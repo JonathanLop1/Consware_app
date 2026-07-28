@@ -49,7 +49,7 @@ flutter run
 Se ejecutó y validó la aplicación tanto en emulador como en **Chrome (`http://localhost:8081`)**:
 
 1. **Flujo de Creación de Solicitud:**
-* Registro exitoso de gastos con montos $\le \$500.000$ COP (Aprobación automática devuelta por la API).
+* Registro exitoso de gastos con montos $<= \$500.000$ COP (Aprobación automática devuelta por la API).
 * Registro exitoso de gastos con montos $> \$500.000$ COP (Estado inicial `Pendiente`).
 
 
@@ -67,8 +67,7 @@ Se ejecutó y validó la aplicación tanto en emulador como en **Chrome (`http:/
 
 ## 🤖 Uso de IA
 
-* **Herramientas utilizadas:** ChatGPT / Gemini como asistente de desarrollo y estructuración UI.
+* **Herramientas utilizadas:** Gemini como asistente de desarrollo y estructuración UI.
 * **Uso específico:**
 * Estructuración rápida de modelos de serialización JSON (`Solicitud.fromJson`).
-* Creación del layout base para los widgets de Flutter (`ListView.builder`, `TextFormField` con validadores).
-* La lógica de integración con el servicio de red (`ApiService`), manejo de excepciones HTTP y ajustes de comunicación CORS/puertos locales fueron revisados y validados manualmente.
+* Creación del layout base para los widgets de Flutter (`ListView.builder`, `TextFormField`).
