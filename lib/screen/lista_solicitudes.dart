@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import '../models/solicitud.dart';
 import '../services/api_service.dart';
-import 'crear_solicitud.dart';
+import 'crear_solicitudes.dart';
 
 class ListaSolicitudesScreen extends StatefulWidget {
   final String empleadoId;

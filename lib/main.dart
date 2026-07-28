@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'screens/lista_solicitudes.dart';
+import 'screen/lista_solicitudes.dart';
 
 void main() {
   runApp(const MyApp());
